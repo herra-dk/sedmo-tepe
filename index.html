@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="bg"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Седмо Тепе – крафт бира от Пловдив</title>
+<meta name="claude:search" content="Landing page for a fictional Plovdiv craft brewery called Седмо Тепе, made for a marketing course project. It presents three beers in cans, the story of the city's lost seventh hill, a three-step plan, a starter box offer and a FAQ. Dark dusk illustration of hills with brick-red and amber accents, in Bulgarian.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--ink:#141826;--paper:#F3EBDD;--brick:#B5452F;--amber:#E0A030;--bg:light-dark(#F3EBDD,#141826);--tx:light-dark(#141826,#F3EBDD);--soft:light-dark(#e8dcc6,#1d2234)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lora,Georgia,serif;line-height:1.08;margin:0}
+h1{font-size:clamp(38px,6vw,64px)}h2{font-size:clamp(30px,4vw,44px);margin-bottom:18px}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--paper)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Lora;font-weight:700;font-size:22px;letter-spacing:2px;text-decoration:none}
+.logo svg{width:84px;height:28px}
+nav .links{display:flex;gap:22px;font-size:15px}nav .links a{text-decoration:none;opacity:.85}
+@media(max-width:700px){nav .links{display:none}}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:40px;background:var(--amber);color:var(--ink);font-weight:700;text-decoration:none;border:0;font-size:17px;cursor:pointer}
+.btn.alt{background:transparent;color:inherit;border:2px solid currentColor}
+.btn:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+.hero{background:linear-gradient(#141826,#232b47);color:var(--paper);position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:30px;align-items:center;min-height:min(78vh,720px);padding-top:40px;padding-bottom:40px}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+.hero p.sub{font-size:20px;max-width:34em;opacity:.9;margin:22px 0 30px}
+.hero .row{display:flex;flex-wrap:wrap;gap:14px}
+.scene{position:relative;aspect-ratio:1/1;max-width:560px;width:100%;justify-self:center}
+.scene svg.hills{position:absolute;inset:0;width:100%;height:100%}
+.can{position:absolute;bottom:14%;width:24%;aspect-ratio:1/1.9;border-radius:12%/7%;background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(255,255,255,.2) 30%,transparent 55%,rgba(0,0,0,.32)),var(--c);box-shadow:0 24px 40px rgba(0,0,0,.4);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--t,#F3EBDD);text-align:center}
+.can:before{content:"";position:absolute;top:-4px;left:6%;width:88%;height:10px;border-radius:50%;background:linear-gradient(#ddd,#999)}
+.can b{font-family:Lora;font-size:clamp(14px,2.2vw,22px)}.can small{font-size:clamp(9px,1vw,12px);font-weight:700;color:var(--a,#E0A030);margin-top:4px}
+section{padding:80px 0}
+.prob{background:var(--brick);color:var(--paper)}
+.prob .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px;align-items:center}
+.prob p{font-size:19px;margin:0}
+.story .w.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}
+@media(max-width:860px){.story .w.two{grid-template-columns:minmax(0,1fr)}}
+.story svg{width:100%;height:auto;color:var(--tx)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:30px}
+.step{background:var(--soft);border-radius:18px;padding:28px}
+.step span{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brick);color:var(--paper);font-weight:700;margin-bottom:14px}
+.beers{background:var(--ink);color:var(--paper)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:30px}
+.beer{background:#1d2234;border-radius:18px;padding:28px;display:grid;grid-template-columns:90px minmax(0,1fr);gap:20px;align-items:center}
+.beer .can{position:relative;bottom:auto;width:90px}
+.beer h3{font-size:26px}.beer .meta{color:var(--amber);font-weight:700;font-size:14px;margin:4px 0 8px}
+.offer .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.card{border:2px solid var(--tx);border-radius:20px;padding:32px}
+.card.main{background:var(--amber);color:var(--ink);border-color:var(--amber)}
+.price{font-family:Lora;font-size:48px;font-weight:700;margin:8px 0}
+.card ul{padding-left:20px;margin:0 0 24px}
+.card.main .btn{background:var(--ink);color:var(--paper)}
+.faq details{border-bottom:1px solid color-mix(in srgb,var(--tx) 25%,transparent);padding:18px 0}
+.faq summary{font-weight:700;cursor:pointer;font-size:18px}
+form{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+input{min-height:52px;padding:0 18px;border-radius:40px;border:2px solid var(--paper);background:transparent;color:inherit;font-size:16px;flex:1 1 240px}
+footer{background:var(--ink);color:var(--paper);padding:50px 0;font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+.gate{position:fixed;inset:0;z-index:20;background:rgba(10,12,20,.92);display:grid;place-items:center;padding:20px}
+.gate div{background:var(--paper);color:var(--ink);border-radius:22px;padding:36px;max-width:440px;text-align:center}
+.gate .row{display:flex;gap:12px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+.gate[hidden]{display:none}
+.note{font-size:14px;opacity:.75;margin-top:14px}
+</style></head><body>
+<div class="gate" id="gate"><div><h2 style="font-size:30px">Навършил ли си 18?</h2><p>Сайтът съдържа информация за алкохолни напитки и е само за пълнолетни.</p><div class="row"><button class="btn" id="yes" style="background:var(--brick);color:var(--paper)">Да, на 18+ съм</button><button class="btn alt" id="no">Не</button></div><p class="note" id="gmsg"></p></div></div>
+<nav><div class="w"><a class="logo" href="#top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-160 -50 330 100">  <g fill="currentColor">    <path d="M-150,40 Q-140,10 -122,8 Q-104,8 -98,40Z"/>    <path d="M-108,40 Q-96,-8 -70,-10 Q-46,-8 -40,40Z"/>    <path d="M-52,40 Q-40,-36 -8,-38 Q22,-36 30,40Z"/>    <path d="M18,40 Q28,0 50,-2 Q70,0 76,40Z"/>    <path d="M66,40 Q76,16 92,14 Q106,14 112,40Z"/>    <path d="M104,40 Q110,24 120,22 Q130,24 132,40Z"/>  </g>  <path d="M128,38 Q134,-4 150,-6 Q164,-4 166,38" fill="none" stroke="#E0A030" stroke-width="5" stroke-dasharray="8 6" stroke-linecap="round"/>  <rect x="-155" y="42" width="322" height="6" rx="3" fill="currentColor"/></svg>СЕДМО ТЕПЕ</a><div class="links"><a href="#story">Историята</a><a href="#beers">Бирите</a><a href="#offer">Кутии</a><a href="#faq">Въпроси</a></div><a class="btn" href="#offer" style="min-height:44px;padding:0 20px;font-size:15px">Поръчай</a></div></nav>
+<header class="hero" id="top"><div class="w">
+<div><h1>Пловдив изгуби едно тепе. <i style="color:var(--amber)">Ние го сварихме.</i></h1>
+<p class="sub">Нефилтрирана крафт бира на малки партиди от Капана. Доставяме я до вратата ти до 24 часа в Пловдив и до 48 часа в цялата страна.</p>
+<div class="row"><a class="btn" href="#offer">Вземи стартова кутия · 19,90 €</a><a class="btn alt" href="#beers">Виж бирите</a></div>
+<p class="note">Само за пълнолетни · Пий отговорно</p></div>
+<div class="scene" aria-hidden="true">
+<svg class="hills" viewBox="0 0 560 560"><circle cx="430" cy="130" r="46" fill="#E0A030" opacity=".9"/>
+<g fill="#2c3554"><path d="M0,430 Q50,330 110,325 Q170,330 190,430Z"/><path d="M140,430 Q190,280 260,270 Q330,280 350,430Z"/><path d="M420,430 Q460,350 500,345 Q545,350 560,430Z"/></g>
+<path d="M330,430 Q360,300 400,295 Q445,300 450,430" fill="rgba(224,160,48,.12)" stroke="#E0A030" stroke-width="4" stroke-dasharray="12 9"/>
+<rect y="430" width="560" height="130" fill="#0f1320"/></svg>
+<div class="can" style="--c:#d9b45a;--t:#141826;--a:#141826;left:10%"><b>Небет</b><small>ПИЛЗНЕР</small></div>
+<div class="can" style="--c:#B5452F;left:38%;bottom:18%;width:26%"><b>Джендем</b><small>IPA</small></div>
+<div class="can" style="--c:#2a1d17;left:68%"><b>Марково</b><small>СТАУТ</small></div>
+</div></div></header>
+
+<section class="prob"><div class="w"><h2 style="margin:0">Писна ли ти от една и съща бира на всяка маса?</h2><p>Бира без вкус, без история и без човек зад нея. Пиеш по-малко, но искаш всяка бира да си струва. Ние мислим същото.</p></div></section>
+
+<section class="story" id="story"><div class="w two">
+<div><h2>Седмото тепе живее в бирата</h2><p>Пловдив е градът на седемте тепета. Днес обаче виждаш само шест. Марково тепе е разкопано в началото на ХХ век и камъкът му е вграден в улиците на града.</p><p>Ние сме малка пивоварна в Капана. Варим на партиди от по 1 000 литра, без филтриране и пастьоризация, и даваме на всяка бира името на някое тепе. Така историята на града се пие, а не само се разказва.</p></div>
+<svg style="max-width:520px;justify-self:center" xmlns="http://www.w3.org/2000/svg" viewBox="-160 -50 330 100">  <g fill="currentColor">    <path d="M-150,40 Q-140,10 -122,8 Q-104,8 -98,40Z"/>    <path d="M-108,40 Q-96,-8 -70,-10 Q-46,-8 -40,40Z"/>    <path d="M-52,40 Q-40,-36 -8,-38 Q22,-36 30,40Z"/>    <path d="M18,40 Q28,0 50,-2 Q70,0 76,40Z"/>    <path d="M66,40 Q76,16 92,14 Q106,14 112,40Z"/>    <path d="M104,40 Q110,24 120,22 Q130,24 132,40Z"/>  </g>  <path d="M128,38 Q134,-4 150,-6 Q164,-4 166,38" fill="none" stroke="#E0A030" stroke-width="5" stroke-dasharray="8 6" stroke-linecap="round"/>  <rect x="-155" y="42" width="322" height="6" rx="3" fill="currentColor"/></svg>
+</div>
+<div class="w"><h2 style="margin-top:60px">Как работи</h2><div class="steps">
+<div class="step"><span>1</span><h3>Избери кутия</h3><p>Стартова кутия с 6 кена или месечен клуб с 8 кена и сезонна изненада.</p></div>
+<div class="step"><span>2</span><h3>Ние я сваряваме и пращаме</h3><p>Всяка партида е прясна. Кутията тръгва в деня на бутилирането.</p></div>
+<div class="step"><span>3</span><h3>Наздраве с характер</h3><p>Във всяка кутия има картичка с историята на тепето и QR към видео от пивоварната.</p></div>
+</div></div></section>
+
+<section class="beers" id="beers"><div class="w"><h2>Три тепета. Три бири.</h2><div class="grid3" id="bl"></div></div></section>
+
+<section class="offer" id="offer"><div class="w">
+<div class="card main"><h3>Стартова кутия</h3><div class="price">19,90 €</div><ul><li>6 кена по 0,44 л: по 2 от всяка бира</li><li>Картичка с легендата за Марково тепе</li><li>Безплатна доставка за поръчки над 40 €</li></ul><a class="btn" href="#order">Поръчай стартова кутия</a></div>
+<div class="card"><h3>Клуб „Седмо тепе“</h3><div class="price">29 € / месец</div><ul><li>8 кена всеки месец, едно от тях е сезонна бира</li><li>Първи достъп до лимитирани партиди</li><li>Спираш или пропускаш месец по всяко време</li></ul><a class="btn alt" href="#order">Влез в клуба</a></div>
+</div></section>
+
+<section class="prob" id="order"><div class="w"><div><h2 style="margin:0">Първата партида Марково е само 1 000 кена</h2><p style="margin-top:14px">Остави имейл и ще ти пратим линк за поръчка преди всички останали.</p></div>
+<div><form id="f"><input type="email" id="em" required placeholder="твоят имейл" aria-label="Имейл"><button class="btn" type="submit">Запази кенче</button></form><p class="note" id="fmsg">С изпращането потвърждаваш, че си на 18+.</p></div></div></section>
+
+<section class="faq" id="faq"><div class="w"><h2>Въпроси</h2><div id="ql"></div></div></section>
+
+<footer><div class="w"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-160 -50 330 100">  <g fill="currentColor">    <path d="M-150,40 Q-140,10 -122,8 Q-104,8 -98,40Z"/>    <path d="M-108,40 Q-96,-8 -70,-10 Q-46,-8 -40,40Z"/>    <path d="M-52,40 Q-40,-36 -8,-38 Q22,-36 30,40Z"/>    <path d="M18,40 Q28,0 50,-2 Q70,0 76,40Z"/>    <path d="M66,40 Q76,16 92,14 Q106,14 112,40Z"/>    <path d="M104,40 Q110,24 120,22 Q130,24 132,40Z"/>  </g>  <path d="M128,38 Q134,-4 150,-6 Q164,-4 166,38" fill="none" stroke="#E0A030" stroke-width="5" stroke-dasharray="8 6" stroke-linecap="round"/>  <rect x="-155" y="42" width="322" height="6" rx="3" fill="currentColor"/></svg>СЕДМО ТЕПЕ</div><div>Крафт пивоварна · Капана, Пловдив<br>Само за лица над 18 г. · Пий отговорно · Не шофирай след алкохол.</div><div>Измислен бранд за курсов проект AI for Marketing.</div></div></footer>
+<script>{
+const beers=[["Небет","Пилзнер · 4,8%","Свеж и хрупкав, с чешки хмел. Бирата за лятна вечер на Небет тепе.","#d9b45a","#141826"],["Джендем","IPA · 6,5%","Цитрус, бор и смела горчивина. Името значи „ад“. Горещо е, но си струва.","#B5452F","#F3EBDD"],["Марково","Стаут · 6,2%","Тъмен, с кафе и шоколад. В памет на изчезналото седмо тепе.","#2a1d17","#F3EBDD"]];
+document.getElementById('bl').innerHTML=beers.map(b=>'<div class="beer"><div class="can" style="--c:'+b[3]+';--t:'+b[4]+';--a:'+b[4]+'"><b style="font-size:14px">'+b[0]+'</b></div><div><h3>'+b[0]+'</h3><div class="meta">'+b[1]+'</div><p style="margin:0">'+b[2]+'</p></div></div>').join('');
+const q=[["Доставяте ли извън Пловдив?","Да. В Пловдив до 24 часа, в останалата част на България до 48 часа с куриер. При доставка куриерът проверява лична карта."],["Колко трае бирата?","Нефилтрирана е и не е пастьоризирана, затова е най-добра до 90 дни. Дръж я в хладилник."],["Мога ли да спра абонамента?","Да, с един клик в профила си. Без договор и без такси."],["Може ли да ви посетя?","Тейпрумът в Капана отваря през пролетта. Членовете на клуба получават покана за откриването."]];
+document.getElementById('ql').innerHTML=q.map(x=>'<details><summary>'+x[0]+'</summary><p>'+x[1]+'</p></details>').join('');
+const g=document.getElementById('gate');let ok=false;try{ok=localStorage.getItem('st18')==='1'}catch(e){}
+if(ok)g.hidden=true;
+document.getElementById('yes').onclick=()=>{g.hidden=true;try{localStorage.setItem('st18','1')}catch(e){}};
+document.getElementById('no').onclick=()=>{document.getElementById('gmsg').textContent='Съжаляваме, сайтът е само за пълнолетни. Върни се, когато навършиш 18.'};
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('fmsg').textContent='Благодарим! Това е демо страница, затова имейлът не се записва никъде.'});
+}</script>
+</body></html>
